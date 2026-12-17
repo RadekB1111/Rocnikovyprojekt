@@ -159,7 +159,12 @@ Do budoucna bych chtěl projekt dále rozšířit například o:
 
 Ukázka přepnutí typu kostky, animace kutálení s LED diodami, zvukové odezvy bzučáku a zobrazení výsledku hodu:
 
-[Přehrát video ukázku funkčnosti (MP4)](media/video_ukazka.mp4)
+[Přehrát video ukázku funkčnosti (MP4)]
+
+
+https://github.com/user-attachments/assets/63405ec9-6fd5-4fde-8683-5ef149adf3f5
+
+
 
 ## 11. Použité zdroje
 
