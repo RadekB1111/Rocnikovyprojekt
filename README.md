@@ -147,14 +147,13 @@ Do budoucna bych chtěl projekt dále rozšířit například o:
 
 ### Sestavené zařízení v provozu
 
-![Sestavené Arduino Uno s Multifunkčním shieldem a napájením z powerbanky](<img width="4096" height="3070" alt="957929817_2152621912127283_5167323347498150143_n" src="https://github.com/user-attachments/assets/1ba46d59-f8e5-44dc-a7cf-90b107ec908f" />
-)
+![Sestavené Arduino Uno s Multifunkčním shieldem a napájením z powerbanky]
+<img width="4096" height="3070" alt="957929817_2152621912127283_5167323347498150143_n" src="https://github.com/user-attachments/assets/0f9000d7-4c4b-4495-998c-b49eef78606b" />
 
-### Detail displeje při přepnutí typu kostky (d20)
 
-![Detail 7segmentového displeje se zobrazeným typem kostky d20](![Uploading 957929817_2152621912127283_5167323347498150143_n.jpg…]()
-<img width="3024" height="4025" alt="958895289_2218472655547867_6107492480248128026_n" src="https://github.com/user-attachments/assets/963b4d6f-c741-4d71-a1ac-32c780008a04" />
-)
+### Detail displeje při přepnutí typu kostky (d20) 
+<img width="3024" height="4025" alt="958895289_2218472655547867_6107492480248128026_n" src="https://github.com/user-attachments/assets/881cf2be-8821-4dac-942c-f3c5c79164a9" />
+
 
 ### Video ukázka funkčnosti
 
